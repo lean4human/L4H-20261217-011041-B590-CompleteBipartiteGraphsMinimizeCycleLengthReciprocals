@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011041-B590-CompleteBipartiteGraphsMinimizeCycleLengthReciprocals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ae9b277f9c7a52a1e4107a7bffc27263b4d6643282bf98c85da377c50c981a29",
+      "source": {
+        "revision": "6b56a2261f1e60b61c5673f8bcaaf0e72db327b5",
+        "path": "README.md",
+        "sha256": "7704d579b4a5c28ce8c537e28412f91260fccbb7eaf917cf9093602fba468458",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section VII, author-archive PDF page 14, equation (2) and the following paragraph beginning “In other words”.",
+        "prior_credit": "Aleksa Milojević, Richard Montgomery, Alexey Pokrovskiy and Benny Sudakov proved the minimization for a sufficiently large smaller part in Theorem 1.2 of their 2026 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $a,b$ be integers with $1\\le a\\le b$. Among finite simple undirected graphs with exactly $a+b$ vertices and exactly $ab$ edges, does the complete bipartite graph $K_{a,b}$ always minimize the sum of reciprocals of distinct cycle lengths? In other words, does every such graph $G$ satisfy\n$$\\sum_{\\ell\\in C(K_{a,b})}\\frac{1}{\\ell}\\le\\sum_{\\ell\\in C(G)}\\frac{1}{\\ell}\\,?$$",
+          "title": "Do complete bipartite graphs minimize the reciprocal sum of distinct cycle lengths?",
+          "value": "State exact extremality when the order and edge count are those of a complete bipartite graph, including every positive smaller part size."
+        },
+        "zh": {
+          "statement": "设 $a,b$ 是满足 $1\\le a\\le b$ 的整数。在恰有 $a+b$ 个顶点和 $ab$ 条边的有限无向简单图中，完全二部图 $K_{a,b}$ 是否总能使不同圈长的倒数和最小？也就是说，每个这样的图 $G$ 是否都满足\n$$\\sum_{\\ell\\in C(K_{a,b})}\\frac{1}{\\ell}\\le\\sum_{\\ell\\in C(G)}\\frac{1}{\\ell}\\,?$$",
+          "title": "完全二部图能否使不同圈长的倒数和最小？",
+          "value": "在顶点数与边数均固定为完全二部图相应数值的条件下，表述覆盖所有正的较小部大小的极值问题。"
+        }
+      }
+    }
+  }
 }
